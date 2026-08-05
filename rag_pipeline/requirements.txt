@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+psycopg2-binary
+sentence-transformers
+python-dotenv
+rank-bm25
+nltk
+google-genai
