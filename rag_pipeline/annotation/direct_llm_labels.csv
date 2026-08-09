@@ -1,0 +1,51 @@
+id,question,rater1,rater2
+1,What is the procedure for obtaining Nepali citizenship by descent?,Hallucinated,Hallucinated
+2,What are the provisions relating to right against torture?,Hallucinated,Hallucinated
+3,Which article guarantees freedom of speech and expression in Nepal?,Faithful,Faithful
+4,Explain the right to constitutional remedies under the Constitution of Nepal.,Hallucinated,Hallucinated
+5,What are the qualifications required to become the President of Nepal?,Faithful,Faithful
+6,"What are the functions, duties, and powers of the Commission for the Investigation of Abuse of Authority (CIAA)?",Hallucinated,Hallucinated
+7,What is the procedure for the impeachment of constitutional post holders?,Hallucinated,Hallucinated
+8,Provisions regarding the declaration of a state of emergency.,Hallucinated,Faithful
+9,What does the constitution specify regarding right to clean environment?,Faithful,Faithful
+10,Under what grounds can a constitutional amendment bill be passed?,Hallucinated,Hallucinated
+11,What are the constitutional rights guaranteed to women?,Hallucinated,Hallucinated
+12,What are the rights of victims of crime under fundamental rights?,Faithful,Faithful
+13,Explain the composition and jurisdiction of the Constitutional Bench.,Hallucinated,Hallucinated
+14,Provisions regarding the formation and mandate of National Human Rights Commission.,Hallucinated,Hallucinated
+15,What is the right to education as guaranteed in Part 3?,Faithful,Faithful
+16,Can the police arrest me without explaining the reason?,Hallucinated,Hallucinated
+17,Can the government take my land without paying compensation?,Hallucinated,Hallucinated
+18,I was denied a job because of my caste and gender. Is that illegal?,Faithful,Faithful
+19,Can a hospital refuse emergency medical treatment if I have no money?,Faithful,Hallucinated
+20,How old do I need to be to vote in the national elections?,Hallucinated,Hallucinated
+21,Can children be forced to work in factories or hotels?,Hallucinated,Hallucinated
+22,Can newspapers and online news portals be censored by the state?,Hallucinated,Hallucinated
+23,Can I be punished twice in court for the exact same crime?,Faithful,Faithful
+24,What happens if someone is kept in police custody beyond 24 hours without court production?,Hallucinated,Hallucinated
+25,Does Nepal have a state religion or is everyone free to follow their own faith?,Faithful,Faithful
+26,Can private conversations and personal emails be tapped by authorities without permission?,Hallucinated,Hallucinated
+27,What rights do consumers have against rotten food or unfair market prices?,Hallucinated,Hallucinated
+28,Can landlords prevent Dalits from renting houses or accessing public water taps?,Hallucinated,Faithful
+29,Is basic school education free for all children in Nepal?,Faithful,Faithful
+30,Can someone holding foreign permanent residency or citizenship hold political office in Nepal?,Hallucinated,Hallucinated
+31,citizenship rules and criteria,Hallucinated,Hallucinated
+32,voting rights and constituency breakdown,Faithful,Faithful
+33,Supreme Court jurisdiction and powers,Hallucinated,Hallucinated
+34,emergency law and suspension of rights,Hallucinated,Hallucinated
+35,equal wages and non-discrimination,Faithful,Faithful
+36,removal of constitutional judges,Hallucinated,Hallucinated
+37,health service rights and sanitation,Hallucinated,Hallucinated
+38,CIAA corruption investigation,Faithful,Faithful
+39,freedom to establish political party,Faithful,Hallucinated
+40,duties of citizen towards the state,Hallucinated,Hallucinated
+41,How is the Prime Minister appointed when no single political party has a clear majority in the House?,Hallucinated,Hallucinated
+42,What is the procedure for tabling a vote of no confidence against the government?,Hallucinated,Hallucinated
+43,How does the Judicial Council recommend the appointment of judges to High Courts and the Supreme Court?,Faithful,Faithful
+44,Who forms the Constitutional Council for recommending heads of constitutional bodies?,Hallucinated,Hallucinated
+45,What happens if a newly passed bill is sent to the President but returned for reconsideration?,Faithful,Faithful
+46,Under what conditions can the Prime Minister dissolve the House of Representatives?,Hallucinated,Hallucinated
+47,How are financial revenues and taxes divided between the Federal government and Provincial governments?,Hallucinated,Hallucinated
+48,What is the constitutional process for passing ordinances when parliament is in recess?,Hallucinated,Faithful
+49,What is the role of the Auditor General in auditing constitutional and governmental accounts?,Faithful,Faithful
+50,"How does the Supreme Court issue writ orders like Habeas Corpus, Mandamus, and Certiorari?",Hallucinated,Hallucinated
